@@ -1,0 +1,9 @@
+Cylore Construction :--- Admin Password
+Emaill:- test@example.com
+Password:- password
+
+Node Module Dwonload:--
+npm i 
+
+Composer Downlod 
+composer install
